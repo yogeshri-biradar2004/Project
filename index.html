@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Medical Diagnosis Expert System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Hospital Diagnosis Expert System</h1>
+    <form id="symptomForm">
+      <label>Fever:</label>
+      <select name="fever" required>
+        <option value="" disabled
+      selected>select an option</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+
+      <label>Cough:</label>
+      <select name="cough" required>
+        <option value="" disabled
+      selected>select an option</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+
+      <label>Headache:</label>
+      <select name="headache" required>
+        <option value="" disabled
+      selected>select an option</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+
+      <label>Shortness of breath:</label>
+      <select name="breath" required>
+        <option value="" disabled
+      selected>select an option</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+
+      <button type="submit">Diagnose</button>
+    </form>
+
+    <div id="diagnosis"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
